@@ -98,6 +98,7 @@ VAD:
 2、[如何部署集成index-tts本地语音](./index-stream-integration.md)<br/>
 3、[如何部署集成fish-speech本地语音](./fish-speech-integration.md)<br/>
 4、[如何部署集成PaddleSpeech本地语音](./paddlespeech-deploy.md)<br/>
+5、[如何部署集成CosyVoice3本地流式语音](./cosyvoice3-stream-integration.md)<br/>
 
 ### 12、性能测试教程
 1、[各组件速度测试指南](./performance_tester.md)<br/>

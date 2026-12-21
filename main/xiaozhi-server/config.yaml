@@ -1188,3 +1188,17 @@ TTS:
     # speed: 50  # 语速：0-100
     # pitch: 50  # 语调：0-100
     # language: "中文"  # 指定输出语种,如:中文、英语、日语、韩语等,请根据所选音色支持的语言进行设置,不填则默认为中文
+  CosyVoice3StreamTTS:
+    # 自部署 CosyVoice3 流式 TTS 服务（HTTP chunked 返回 24000Hz 单声道 s16le 原始 PCM）
+    # 服务端提供 POST /tts：请求 {"text": "...", "format": "pcm"}，响应 audio/pcm 流式 PCM
+    # 部署与接入说明见 docs/cosyvoice3-stream-integration.md
+    type: cosyvoice_stream
+    url: "http://127.0.0.1:8000/tts"
+    # 服务端开启鉴权时按需填写请求头（请勿把真实密钥提交到仓库）
+    headers:
+      Authorization: "Bearer 你的API密钥"
+    params:
+      format: "pcm"
+    output_dir: tmp/
+    tts_timeout: 120
+    # language: "中文"  # 指定输出语种，如:中文、英语、日语、韩语等，不填则默认为中文
